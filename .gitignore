@@ -114,9 +114,11 @@ dmypy.json
 # Dataset files
 *.csv
 *.json
-*.txt
 data/
 datasets/
+
+# Allow requirements.txt
+!requirements.txt
 
 # Model files
 *.pkl
